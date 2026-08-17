@@ -1,0 +1,1 @@
+export default function BannerShell({children,className=''}){return <article className={`relative overflow-hidden rounded-[22px] border border-white/[.07] bg-gradient-to-br from-white/[.055] to-white/[.018] p-6 md:p-8 ${className}`}>{children}</article>}
